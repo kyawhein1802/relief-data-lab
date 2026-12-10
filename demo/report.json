@@ -1,0 +1,183 @@
+{
+  "synthetic": true,
+  "quality": {
+    "received": 1239,
+    "accepted": 1200,
+    "rejected": 39,
+    "reasons": {
+      "duplicate_id": 13,
+      "out_of_range_household_size": 15,
+      "missing_food_gap_days": 11
+    }
+  },
+  "groups": [
+    {
+      "area": "Central",
+      "round": 1,
+      "households": 79,
+      "displaced": 22,
+      "income_loss": 34,
+      "food_days": 273,
+      "water_minutes": 4157,
+      "simulated_followup": 41
+    },
+    {
+      "area": "Central",
+      "round": 2,
+      "households": 94,
+      "displaced": 39,
+      "income_loss": 44,
+      "food_days": 307,
+      "water_minutes": 4639,
+      "simulated_followup": 48
+    },
+    {
+      "area": "Central",
+      "round": 3,
+      "households": 87,
+      "displaced": 38,
+      "income_loss": 41,
+      "food_days": 313,
+      "water_minutes": 4065,
+      "simulated_followup": 50
+    },
+    {
+      "area": "East",
+      "round": 1,
+      "households": 67,
+      "displaced": 28,
+      "income_loss": 33,
+      "food_days": 277,
+      "water_minutes": 3057,
+      "simulated_followup": 39
+    },
+    {
+      "area": "East",
+      "round": 2,
+      "households": 77,
+      "displaced": 29,
+      "income_loss": 30,
+      "food_days": 285,
+      "water_minutes": 3379,
+      "simulated_followup": 39
+    },
+    {
+      "area": "East",
+      "round": 3,
+      "households": 80,
+      "displaced": 30,
+      "income_loss": 41,
+      "food_days": 215,
+      "water_minutes": 3938,
+      "simulated_followup": 46
+    },
+    {
+      "area": "North",
+      "round": 1,
+      "households": 81,
+      "displaced": 35,
+      "income_loss": 39,
+      "food_days": 280,
+      "water_minutes": 4118,
+      "simulated_followup": 44
+    },
+    {
+      "area": "North",
+      "round": 2,
+      "households": 94,
+      "displaced": 40,
+      "income_loss": 50,
+      "food_days": 322,
+      "water_minutes": 4242,
+      "simulated_followup": 47
+    },
+    {
+      "area": "North",
+      "round": 3,
+      "households": 68,
+      "displaced": 28,
+      "income_loss": 27,
+      "food_days": 235,
+      "water_minutes": 3237,
+      "simulated_followup": 40
+    },
+    {
+      "area": "South",
+      "round": 1,
+      "households": 76,
+      "displaced": 28,
+      "income_loss": 34,
+      "food_days": 255,
+      "water_minutes": 3334,
+      "simulated_followup": 43
+    },
+    {
+      "area": "South",
+      "round": 2,
+      "households": 74,
+      "displaced": 32,
+      "income_loss": 29,
+      "food_days": 258,
+      "water_minutes": 3606,
+      "simulated_followup": 39
+    },
+    {
+      "area": "South",
+      "round": 3,
+      "households": 89,
+      "displaced": 32,
+      "income_loss": 45,
+      "food_days": 273,
+      "water_minutes": 4495,
+      "simulated_followup": 50
+    },
+    {
+      "area": "West",
+      "round": 1,
+      "households": 70,
+      "displaced": 20,
+      "income_loss": 31,
+      "food_days": 268,
+      "water_minutes": 3466,
+      "simulated_followup": 36
+    },
+    {
+      "area": "West",
+      "round": 2,
+      "households": 83,
+      "displaced": 26,
+      "income_loss": 45,
+      "food_days": 270,
+      "water_minutes": 3624,
+      "simulated_followup": 43
+    },
+    {
+      "area": "West",
+      "round": 3,
+      "households": 81,
+      "displaced": 28,
+      "income_loss": 31,
+      "food_days": 317,
+      "water_minutes": 4196,
+      "simulated_followup": 44
+    }
+  ],
+  "model": {
+    "method": "StandardScaler + logistic regression",
+    "features": [
+      "household_size",
+      "displaced",
+      "food_gap_days",
+      "water_minutes",
+      "income_loss"
+    ],
+    "train_rows": 900,
+    "test_rows": 300,
+    "roc_auc": 0.7,
+    "balanced_accuracy": 0.639,
+    "brier_score": 0.218,
+    "baseline_brier": 0.248,
+    "threshold": 0.5,
+    "scope": "Synthetic demonstration only; no real household predictions, no operational use. Training and inference run locally."
+  }
+}
